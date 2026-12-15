@@ -2,6 +2,10 @@
   <img src="assets/app-icon.png" width="112" height="112" alt="VideoDownload">
 </p>
 
+<p align="center">
+  <strong>繁體中文</strong> · <a href="README.en.md">English</a> · <a href="README.ja.md">日本語</a> · <a href="README.ko.md">한국어</a>
+</p>
+
 # VideoDownload 桌面版
 
 貼上影片網址，選擇畫質，把有權保存的影片下載到電腦。需要分開下載的影音軌會自動合併。介面支援繁體中文、English、日本語、한국어。
