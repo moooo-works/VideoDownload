@@ -10,11 +10,11 @@
 
 Paste a video link, choose the quality, and save the video to your computer. VideoDownload automatically combines separate audio and video tracks. The interface is available in Traditional Chinese, English, Japanese, and Korean.
 
-> **Version 0.10.4 is in internal testing. Downloads are not yet available.** Once we finish checking the licenses and corresponding source code for the bundled tools, we’ll post installers and checksums on [GitHub Releases](https://github.com/moooo-works/VideoDownload/releases).
+> **[Download 0.10.4 for Apple Silicon Macs](https://github.com/moooo-works/VideoDownload/releases/tag/v0.10.4)** · The release includes the DMG, third-party sources and SHA-256 checksums. Windows is still in testing.
 
 ## Installation
 
-| Platform | Status in 0.10.4 | When the installer is available |
+| Platform | Status in 0.10.4 | Installation |
 | --- | --- | --- |
 | Mac · Apple silicon (M series) | Signed with Developer ID and notarized by Apple | Open the DMG, drag VideoDownload to Applications, then open it from there. |
 | Windows · x64 | Code signing and testing on a Windows PC are pending | Run the installer, then open VideoDownload from the Start menu. |

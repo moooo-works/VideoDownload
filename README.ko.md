@@ -10,11 +10,11 @@
 
 동영상 주소를 붙여넣고 화질을 선택하면 컴퓨터에 동영상을 저장할 수 있습니다. 영상과 음성이 따로 제공되는 경우 자동으로 한 파일로 합칩니다. 화면 언어는 중국어 번체, 영어, 일본어, 한국어 중에서 선택할 수 있습니다.
 
-> **0.10.4 버전은 내부 테스트 중이며 아직 다운로드할 수 없습니다.** 포함된 도구의 라이선스와 해당 소스 코드 확인을 마치면 [GitHub Releases](https://github.com/moooo-works/VideoDownload/releases)에 설치 파일과 체크섬을 공개할 예정입니다.
+> **[macOS 0.10.4 다운로드(Apple Silicon)](https://github.com/moooo-works/VideoDownload/releases/tag/v0.10.4)** · DMG, 타사 소스 코드 및 SHA-256 체크섬을 제공합니다. Windows 버전은 아직 테스트 중입니다.
 
 ## 설치
 
-| 플랫폼 | 0.10.4 진행 상황 | 배포 후 설치 방법 |
+| 플랫폼 | 0.10.4 진행 상황 | 설치 방법 |
 | --- | --- | --- |
 | Mac · Apple Silicon(M 시리즈) | Developer ID 서명 및 Apple 공증 완료 | DMG를 열고 VideoDownload를 ‘응용 프로그램’ 폴더로 드래그한 다음 해당 폴더에서 실행합니다. |
 | Windows · x64 | 코드 서명 및 Windows PC 테스트 미완료 | 설치 프로그램을 실행한 다음 시작 메뉴에서 VideoDownload를 엽니다. |

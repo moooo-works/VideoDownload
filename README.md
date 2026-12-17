@@ -10,7 +10,7 @@
 
 貼上影片網址，選擇畫質，把有權保存的影片下載到電腦。需要分開下載的影音軌會自動合併。介面支援繁體中文、English、日本語、한국어。
 
-> **0.10.4 正在內測，尚未開放下載。** 待內附工具的授權與對應原始碼核對完成後，會在 [GitHub Releases](https://github.com/moooo-works/VideoDownload/releases) 提供安裝檔和校驗碼。
+> **[下載 macOS 0.10.4（Apple Silicon）](https://github.com/moooo-works/VideoDownload/releases/tag/v0.10.4)** · 同頁提供 DMG、第三方來源與 SHA-256 校驗碼。Windows 版仍在測試中。
 
 ## 安裝
 
